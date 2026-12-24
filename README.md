@@ -4,7 +4,6 @@ A web platform where students post collaboration requests, find
 projects that match their skills and team up. Built as my final year
 Computer Science project at Federal University Dutse, Nigeria.
 
-Live demo: https://student-collab-xi.vercel.app
 
 ## Features
 - Secure sign up and login (JWT, hashed passwords, rate limiting)
